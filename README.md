@@ -19,7 +19,7 @@ Weekly recitation sessions have been established as an additional learning resou
 | **Oct 26–30** | Classification models II: Logistic regression, classifier evaluation (ROC/AUC, precision/recall/F1, calibration) | [Python Notebook](Recitation7_Logistic_Regression.ipynb) | |
 | **Nov 2–6** | Nonparametric methods: KNN (regression + classification), LDA/QDA | [Python Notebook](Recitation8_HW_Review.ipynb)| |
 | **Nov 9–13** | Neural networks: MLP fundamentals, backprop intuition, softmax/cross-entropy, intro CNNs | [Python Notebook](Recitation9_HW4_Review.ipynb) | |
-| **Nov 16–20** | Decision trees & ensemble methods (bagging/boosting) | | |
+| **Nov 16–20** | Decision trees & ensemble methods (bagging/boosting) | [Python Notebook](Recitation10_HW4_Review.ipynb) | |
 | *(Nov 23–27 — Thanksgiving, no recitation)* | | | |
-| **Nov 30–Dec 4** | Unsupervised learning: K-means and the EM algorithm for Gaussian Mixture Models | | |
-| **Dec 7–11** | Support Vector Machines + PCA | | |
+| **Nov 30–Dec 4** | Unsupervised learning: K-means and the EM algorithm for Gaussian Mixture Models | [Python Notebook](Recitation11_HW5_Review.ipynb) | |
+| **Dec 7–11** | Support Vector Machines + PCA | [Python Notebook](Recitation12_HW5_Review.ipynb) | |
